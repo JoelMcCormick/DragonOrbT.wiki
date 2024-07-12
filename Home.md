@@ -1,1 +1,6 @@
-Welcome to the DragonOrbT wiki!
+Welcome to the Dragon Orb T Campaign wiki!
+
+***
+
+# Navigation
+* [[Game Information]]
